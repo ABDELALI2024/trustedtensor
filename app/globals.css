@@ -124,6 +124,26 @@ button { font: inherit; }
 .site-footer > p { margin: 0; }
 .footer-email { display: inline-flex; gap: 5px; align-items: center; }
 .copyright { color: #70869c; }
+.buyer-section { padding-top: 105px; padding-bottom: 105px; border-top: 1px solid var(--line); }
+.buyer-intro { max-width: 760px; margin-top: 22px; display: grid; grid-template-columns: 1fr .82fr; gap: 44px; align-items: end; }
+.buyer-intro h2, .faq-section h2 { margin: 0; font-size: clamp(31px, 4vw, 46px); line-height: 1.15; font-weight: 500; letter-spacing: -.05em; text-wrap: balance; }
+.buyer-intro > p, .buyer-audience { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.8; }
+.buyer-grid { margin-top: 42px; display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.buyer-grid article { padding: 24px 24px 24px 0; }
+.buyer-grid article + article { padding-left: 24px; border-left: 1px solid var(--line); }
+.buyer-grid h3 { margin: 0 0 9px; font-size: 14px; font-weight: 550; }
+.buyer-grid p { margin: 0; color: var(--muted); font-size: 12px; line-height: 1.8; }
+.buyer-audience { margin-top: 20px; font-size: 11px; }
+.faq-section { padding-top: 84px; padding-bottom: 100px; }
+.faq-section h2 { margin-top: 20px; }
+.faq-list { max-width: 850px; margin-top: 37px; border-top: 1px solid var(--line); }
+.faq-list details { border-bottom: 1px solid var(--line); }
+.faq-list summary { padding: 19px 28px 19px 0; color: var(--foreground); font-size: 14px; font-weight: 500; cursor: pointer; }
+.faq-list summary::marker { color: var(--primary); }
+.faq-list details[open] summary { color: var(--primary); }
+.faq-list details p { max-width: 720px; margin: -3px 0 20px; color: var(--muted); font-size: 12px; line-height: 1.8; }
+.faq-list details a { color: var(--primary); text-decoration: underline; text-underline-offset: 3px; }
+.faq-cta { margin-top: 27px; }
 
 @media (max-width: 800px) {
   .section-wrap { width: min(100% - 40px, 640px); }
@@ -155,6 +175,12 @@ button { font: inherit; }
   .use-case h3 { font-size: 12px; }
   .value-section { padding-block: 78px; grid-template-columns: 1fr; gap: 30px; }
   .value-mark { min-height: 165px; }
+  .buyer-section { padding-block: 78px; }
+  .buyer-intro { grid-template-columns: 1fr; gap: 16px; }
+  .buyer-grid { grid-template-columns: 1fr; }
+  .buyer-grid article, .buyer-grid article + article { padding: 19px 0; border-left: 0; }
+  .buyer-grid article + article { border-top: 1px solid var(--line); }
+  .faq-section { padding-block: 70px; }
   .site-footer { flex-wrap: wrap; padding-inline: 20px; }
 }
 

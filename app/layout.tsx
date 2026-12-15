@@ -1,4 +1,5 @@
 import { Analytics } from '@vercel/analytics/next'
+import { AnalyticsIntegrations } from '@/components/analytics-integrations'
 import { Geist, Geist_Mono } from 'next/font/google'
 import type { Metadata, Viewport } from 'next'
 import './globals.css'
@@ -8,9 +9,32 @@ const geistMono = Geist_Mono({ subsets: ['latin'], variable: '--font-geist-mono'
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://trustedtensor.com'),
-  title: 'TrustedTensor.com | Premium AI Domain For Sale',
-  description: 'Acquire TrustedTensor.com — a premium .COM domain for trusted AI branding, machine learning, and the next generation of artificial intelligence.',
+  title: 'TrustedTensor.com for Sale | Premium AI Domain',
+  description: 'TrustedTensor.com is a premium .com domain offered for acquisition. Explore this AI, machine learning, and trusted technology brand opportunity and contact the owner.',
+  keywords: [
+    'TrustedTensor.com for sale',
+    'premium AI domain for sale',
+    'artificial intelligence domain name',
+    'machine learning domain for sale',
+    'AI startup domain name',
+    'trusted AI domain',
+    'premium technology domain',
+    'AI company branding',
+    'enterprise AI domain name',
+    'buy a premium artificial intelligence domain',
+    'best domain names for AI startups',
+    'domain names for machine learning companies',
+    'brandable domains for artificial intelligence businesses',
+    'premium .com domains for technology companies',
+    'find a domain name for an AI company',
+    'AI infrastructure company domain name',
+  ],
   alternates: { canonical: '/' },
+  robots: { index: true, follow: true },
+  verification: {
+    ...(process.env.GOOGLE_SITE_VERIFICATION ? { google: process.env.GOOGLE_SITE_VERIFICATION } : {}),
+    ...(process.env.BING_SITE_VERIFICATION ? { other: { 'msvalidate.01': process.env.BING_SITE_VERIFICATION } } : {}),
+  },
   openGraph: {
     title: 'TrustedTensor.com — Trust Starts With Intelligence',
     description: 'A premium digital identity for companies building the next generation of trusted artificial intelligence.',
@@ -19,9 +43,9 @@ export const metadata: Metadata = {
     type: 'website',
   },
   twitter: {
-    card: 'summary_large_image',
-    title: 'TrustedTensor.com | Premium AI Domain For Sale',
-    description: 'Build the future of AI on a name you can trust.',
+    card: 'summary',
+    title: 'TrustedTensor.com for Sale | Premium AI Domain',
+    description: 'A premium .com domain offered for acquisition in AI, machine learning, and trusted technology branding.',
   },
   icons: {
     icon: [
@@ -56,6 +80,7 @@ export default function RootLayout({
     <html lang="en" className={`bg-background ${geist.variable} ${geistMono.variable}`}>
       <body className="font-sans antialiased">
         {children}
+        <AnalyticsIntegrations />
         {process.env.NODE_ENV === 'production' && <Analytics />}
       </body>
     </html>

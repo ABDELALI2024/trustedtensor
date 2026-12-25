@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import { ArrowDown, ArrowRight, ArrowUpRight, Check, Cpu, Fingerprint, Layers3, LockKeyhole, Menu, Network, ShieldCheck, X } from 'lucide-react'
 
-const inquiryLink = 'mailto:abdelali.domains@gmail.com?subject=TrustedTensor.com%20Acquisition%20Inquiry'
+const inquiryLink = 'mailto:contact@trustedtensor.com?subject=TrustedTensor.com%20Acquisition%20Inquiry'
 
 const reasons = [
   { icon: Fingerprint, title: 'Memorable', text: 'A distinctive, confident name built to stay with the people who matter.' },
@@ -96,15 +96,15 @@ export function TrustedTensorPage() {
           <details><summary>Is TrustedTensor.com available for acquisition?</summary><p>The domain is offered for sale, subject to availability and confirmation by the owner.</p></details>
           <details><summary>Who should consider acquiring TrustedTensor.com?</summary><p>AI startups, machine-learning companies, enterprise technology providers, and businesses developing trusted AI, data science, or infrastructure solutions may find the name relevant.</p></details>
           <details><summary>Is TrustedTensor.com suitable for an AI startup?</summary><p>Its combination of “Trusted” and “Tensor” makes it a potential brand name for an AI startup. Buyers should assess trademark, legal, and naming fit for their intended use.</p></details>
-          <details><summary>How can I acquire TrustedTensor.com?</summary><p>To discuss a domain purchase, email <a href={inquiryLink}>abdelali.domains@gmail.com</a>. The owner can confirm availability and next steps.</p></details>
-          <details><summary>How can I contact the domain owner?</summary><p>Email <a href={inquiryLink}>abdelali.domains@gmail.com</a> with the subject “TrustedTensor.com Acquisition Inquiry.”</p></details>
+          <details><summary>How can I acquire TrustedTensor.com?</summary><p>To discuss a domain purchase, email <a href={inquiryLink}>contact@trustedtensor.com</a>. The owner can confirm availability and next steps.</p></details>
+          <details><summary>How can I contact the domain owner?</summary><p>Email <a href={inquiryLink}>contact@trustedtensor.com</a> with the subject “TrustedTensor.com Acquisition Inquiry.”</p></details>
         </div>
         <a className="button button-primary faq-cta" href={inquiryLink}>Make an acquisition inquiry <ArrowUpRight size={16} /></a>
       </section>
 
-      <section className="acquisition-section" id="contact"><div className="acquisition-inner"><div className="eyebrow"><span className="eyebrow-line" /> THE NEXT CHAPTER IS YOURS</div><h2>Own <span>TrustedTensor.com</span></h2><p>Ready to establish your next technology brand?</p><div className="hero-actions acquisition-actions"><a className="button button-primary" href={inquiryLink}>Make an offer <ArrowUpRight size={17} /></a><a className="button button-secondary" href={inquiryLink}>Contact domain owner <ArrowRight size={16} /></a></div><div className="acquisition-email"><span>DOMAIN OWNER CONTACT</span><a href={inquiryLink}>abdelali.domains@gmail.com</a></div></div></section>
+      <section className="acquisition-section" id="contact"><div className="acquisition-inner"><div className="eyebrow"><span className="eyebrow-line" /> THE NEXT CHAPTER IS YOURS</div><h2>Own <span>TrustedTensor.com</span></h2><p>Ready to establish your next technology brand?</p><div className="hero-actions acquisition-actions"><a className="button button-primary" href={inquiryLink}>Make an offer <ArrowUpRight size={17} /></a><a className="button button-secondary" href={inquiryLink}>Contact domain owner <ArrowRight size={16} /></a></div><div className="acquisition-email"><span>DOMAIN OWNER CONTACT</span><a href={inquiryLink}>contact@trustedtensor.com</a></div></div></section>
 
-      <footer className="site-footer"><a className="wordmark footer-wordmark" href="#home"><BrandMark /><span>Trusted<span className="wordmark-light">Tensor</span><small>.com</small></span></a><p>Premium Domain For Sale</p><a className="footer-email" href={inquiryLink}>abdelali.domains@gmail.com <ArrowUpRight size={13} /></a><span className="copyright">© {new Date().getFullYear()} TrustedTensor.com</span></footer>
+      <footer className="site-footer"><a className="wordmark footer-wordmark" href="#home"><BrandMark /><span>Trusted<span className="wordmark-light">Tensor</span><small>.com</small></span></a><p>Premium Domain For Sale</p><a className="footer-email" href={inquiryLink}>contact@trustedtensor.com <ArrowUpRight size={13} /></a><span className="copyright">© {new Date().getFullYear()} TrustedTensor.com</span></footer>
     </main>
   )
 }

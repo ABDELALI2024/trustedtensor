@@ -54,12 +54,12 @@ const structuredData = {
         {
           '@type': 'Question',
           name: 'How can I acquire TrustedTensor.com?',
-          acceptedAnswer: { '@type': 'Answer', text: 'To discuss a domain purchase, email abdelali.domains@gmail.com. The owner can confirm availability and next steps.' },
+          acceptedAnswer: { '@type': 'Answer', text: 'To discuss a domain purchase, email contact@trustedtensor.com. The owner can confirm availability and next steps.' },
         },
         {
           '@type': 'Question',
           name: 'How can I contact the domain owner?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Email abdelali.domains@gmail.com with the subject “TrustedTensor.com Acquisition Inquiry.”' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Email contact@trustedtensor.com with the subject “TrustedTensor.com Acquisition Inquiry.”' },
         },
       ],
     },

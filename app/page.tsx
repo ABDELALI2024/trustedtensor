@@ -59,7 +59,7 @@ const structuredData = {
         {
           '@type': 'Question',
           name: 'How can I contact the domain owner?',
-          acceptedAnswer: { '@type': 'Answer', text: 'Email contact@trustedtensor.com with the subject “TrustedTensor.com Acquisition Inquiry.”' },
+          acceptedAnswer: { '@type': 'Answer', text: 'Email contact@trustedtensor.com with the subject “Inquiry regarding TrustedTensor.com.”' },
         },
       ],
     },

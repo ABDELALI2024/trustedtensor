@@ -115,6 +115,8 @@ button { font: inherit; }
 .acquisition-inner h2 { margin: 20px 0 9px; font-size: clamp(39px, 6vw, 62px); line-height: 1.1; letter-spacing: -.06em; font-weight: 500; text-wrap: balance; }
 .acquisition-inner > p { margin: 0; color: var(--muted); font-size: 14px; }
 .acquisition-actions { justify-content: center; margin-top: 26px; }
+.acquisition-inner > p.acquisition-trust { margin: 16px auto 0; max-width: 470px; color: #8ea4ba; font-size: 11px; line-height: 1.55; text-wrap: balance; }
+.acquisition-trust svg { display: inline-block; margin-right: 6px; vertical-align: -2px; color: #7fd4b3; }
 .acquisition-email { margin-top: 39px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
 .acquisition-email span { color: #71879c; font-size: 8px; letter-spacing: .17em; }
 .acquisition-email a { color: #dce8f3; font-size: 12px; }
